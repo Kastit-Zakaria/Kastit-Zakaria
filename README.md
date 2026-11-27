@@ -73,7 +73,17 @@
 
 Full-stack online store built in a team of three for a client brief: React front end consuming a Spring Boot REST API, MySQL database. Developed in sprints with user stories, one feature branch per story and pull requests, plus a user guide, technical documentation and a functional test plan.
 
-### 🎮 [Connect 4](https://github.com/Kastit-Zakaria/ProjectPuissance4)
+### 🎮 [NextPlay – Gaming community platform](https://github.com/Kastit-Zakaria/NextPlay)
+`CodeIgniter 4` `PHP` `MySQL` `AJAX` `Chart.js`
+
+Web platform following the MVC architecture where gamers manage their game library, share news, write articles and challenge other members, with an admin dashboard.
+
+### 🏕️ [StageWeb – Holiday camp management](https://github.com/Kastit-Zakaria/StageWeb)
+`Spring Boot` `JPA/Hibernate` `Thymeleaf` `MySQL`
+
+Web application to manage holiday camps for children (camps, children and registrations), with business rules on age, dates and duplicate registrations.
+
+### 🔴 [Connect 4](https://github.com/Kastit-Zakaria/ProjectPuissance4)
 `Java`
 
 Connect 4 game written in Java.
